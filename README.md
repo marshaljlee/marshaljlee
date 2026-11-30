@@ -1,11 +1,11 @@
 ## Hi, I'm Joshua
 Message of the day:  
-> Sign in to confirm you're not a bot. This helps protect our community. Learn more
+> Lose performance, lose a lot; lose security, lose everything.
 
 
 ---
 
-Last Update: 2026-11-29 04:14:26.641765+00:00  
+Last Update: 2026-11-30 04:48:00.442737+00:00  
 [Contact Me](mailto:marshaljleex%40gmail.com)
 
 ## "Pinned repos"
