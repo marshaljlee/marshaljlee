@@ -1,11 +1,11 @@
 ## Hi, I'm Joshua
 Message of the day:  
-Completely automated!
+definitely need `traverse_obj` in my own scripts. gonna steal it from yt-dlp.
 
 
 ---
 
-Last Update: 2026-12-09 08:14:10.674054+00:00  
+Last Update: 2026-12-10 11:48:15.225440+00:00  
 [Contact Me](mailto:marshaljleex%40gmail.com)
 
 ## "Pinned repos"
