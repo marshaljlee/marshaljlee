@@ -1,11 +1,11 @@
 ## Hi, I'm Joshua
 Message of the day:  
-I have once spent **40 attempts in a whole week** reading assembly only to realise I forgot to `return`. 🤯🤯🤯
+> Sign in to confirm you're not a bot. This helps protect our community. Learn more
 
 
 ---
 
-Last Update: 2026-12-17 03:42:28.168272+00:00  
+Last Update: 2026-12-18 02:56:36.282816+00:00  
 [Contact Me](mailto:marshaljleex%40gmail.com)
 
 ## "Pinned repos"
