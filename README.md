@@ -1,11 +1,13 @@
 ## Hi, I'm Joshua
 Message of the day:  
-I have once spent **40 attempts in a whole week** reading assembly only to realise I forgot to `return`. 🤯🤯🤯
+```js
+0.1 + 0.2 - 0.3 === 5.551115123125783e-17
+```
 
 
 ---
 
-Last Update: 2026-12-19 02:52:57.590707+00:00  
+Last Update: 2026-12-20 02:37:11.552772+00:00  
 [Contact Me](mailto:marshaljleex%40gmail.com)
 
 ## "Pinned repos"
