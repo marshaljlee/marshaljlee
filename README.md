@@ -1,13 +1,11 @@
 ## Hi, I'm Joshua
 Message of the day:  
-```js
-0.1 + 0.2 - 0.3 === 5.551115123125783e-17
-```
+What's the deal with ChatGPT anyway, why would I ever want to talk to my drive's partition table
 
 
 ---
 
-Last Update: 2026-12-20 02:37:11.552772+00:00  
+Last Update: 2026-12-21 02:53:44.998349+00:00  
 [Contact Me](mailto:marshaljleex%40gmail.com)
 
 ## "Pinned repos"
