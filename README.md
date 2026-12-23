@@ -1,11 +1,11 @@
 ## Hi, I'm Joshua
 Message of the day:  
-> Lose performance, lose a lot; lose security, lose everything.
+definitely need `traverse_obj` in my own scripts. gonna steal it from yt-dlp.
 
 
 ---
 
-Last Update: 2026-12-22 04:37:50.009903+00:00  
+Last Update: 2026-12-23 03:50:07.806861+00:00  
 [Contact Me](mailto:marshaljleex%40gmail.com)
 
 ## "Pinned repos"
