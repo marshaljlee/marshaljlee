@@ -1,13 +1,11 @@
 ## Hi, I'm Joshua
 Message of the day:  
-```js
-0.1 + 0.2 - 0.3 === 5.551115123125783e-17
-```
+"jxrouter" doesn't stand for anything. Just a combination of some random letters.
 
 
 ---
 
-Last Update: 2026-12-24 03:53:26.168494+00:00  
+Last Update: 2026-12-25 03:39:13.001952+00:00  
 [Contact Me](mailto:marshaljleex%40gmail.com)
 
 ## "Pinned repos"
