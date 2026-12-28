@@ -1,11 +1,11 @@
 ## Hi, I'm Joshua
 Message of the day:  
-Vercel, go fix your SNI extraction!
+I have once spent **40 attempts in a whole week** reading assembly only to realise I forgot to `return`. 🤯🤯🤯
 
 
 ---
 
-Last Update: 2026-12-27 03:05:56.611690+00:00  
+Last Update: 2026-12-28 03:39:27.033162+00:00  
 [Contact Me](mailto:marshaljleex%40gmail.com)
 
 ## "Pinned repos"
