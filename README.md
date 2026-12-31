@@ -1,13 +1,11 @@
 ## Hi, I'm Joshua
 Message of the day:  
-```js
-0.1 + 0.2 - 0.3 === 5.551115123125783e-17
-```
+definitely need `traverse_obj` in my own scripts. gonna steal it from yt-dlp.
 
 
 ---
 
-Last Update: 2026-12-30 03:55:44.654184+00:00  
+Last Update: 2026-12-31 04:03:10.861511+00:00  
 [Contact Me](mailto:marshaljleex%40gmail.com)
 
 ## "Pinned repos"
