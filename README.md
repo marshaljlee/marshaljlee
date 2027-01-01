@@ -1,11 +1,11 @@
 ## Hi, I'm Joshua
 Message of the day:  
-definitely need `traverse_obj` in my own scripts. gonna steal it from yt-dlp.
+Vercel, go fix your SNI extraction!
 
 
 ---
 
-Last Update: 2026-12-31 04:03:10.861511+00:00  
+Last Update: 2027-01-01 04:20:21.079497+00:00  
 [Contact Me](mailto:marshaljleex%40gmail.com)
 
 ## "Pinned repos"
